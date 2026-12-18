@@ -44,3 +44,7 @@ Task19/
 gcc src/main.c -o task19 -lm
 ./task19
 ```
+
+## Блок-схема
+
+<img width="331" height="881" alt="image" src="https://github.com/user-attachments/assets/e2db8818-9fb7-418f-ba81-8261cb58ca57" />
